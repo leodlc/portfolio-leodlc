@@ -1,0 +1,25 @@
+.panel {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-8);
+  padding: var(--space-12) var(--space-6);
+  text-align: center;
+  background:
+    radial-gradient(30rem 12rem at 0% 0%, var(--color-magenta-soft), transparent 70%),
+    radial-gradient(30rem 12rem at 100% 100%, var(--color-green-soft), transparent 70%), var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.body {
+  max-width: 52ch;
+  font-size: 1.1rem;
+  color: var(--color-muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+}

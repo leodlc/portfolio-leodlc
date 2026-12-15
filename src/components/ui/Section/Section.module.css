@@ -1,0 +1,27 @@
+.section {
+  width: min(100% - 2 * var(--space-6), var(--content-width));
+  margin-inline: auto;
+  padding-block: var(--space-16);
+}
+
+.title {
+  display: inline-block;
+  margin-bottom: var(--space-8);
+  font-size: clamp(1.6rem, 1.2rem + 1.5vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  background: var(--gradient-accent);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.title::after {
+  content: '';
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin-top: var(--space-2);
+  border-radius: var(--radius-full);
+  background: var(--gradient-accent);
+}

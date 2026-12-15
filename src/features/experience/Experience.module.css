@@ -1,0 +1,88 @@
+.timeline {
+  position: relative;
+  display: grid;
+  gap: var(--space-8);
+  margin: 0;
+  padding: 0 0 0 var(--space-8);
+  list-style: none;
+}
+
+/* Vertical line fading from magenta to green. */
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: var(--space-2);
+  bottom: var(--space-2);
+  left: 7px;
+  width: 2px;
+  background: linear-gradient(var(--color-magenta), var(--color-green));
+  border-radius: var(--radius-full);
+}
+
+.item {
+  position: relative;
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition: border-color var(--transition-fast);
+}
+
+.item:hover {
+  border-color: var(--color-magenta);
+}
+
+.item::before {
+  content: '';
+  position: absolute;
+  top: var(--space-8);
+  left: calc(-1 * var(--space-8) + 2px);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-bg);
+  border: 2px solid var(--color-magenta);
+  box-shadow: var(--shadow-glow-magenta);
+}
+
+.itemHeader {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-6);
+}
+
+.role {
+  font-size: 1.15rem;
+}
+
+.company {
+  color: var(--color-green);
+}
+
+.period {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+
+.highlights {
+  display: grid;
+  gap: var(--space-2);
+  color: var(--color-muted);
+}
+
+.highlights li {
+  position: relative;
+  padding-left: var(--space-6);
+}
+
+.highlights li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--color-magenta);
+}

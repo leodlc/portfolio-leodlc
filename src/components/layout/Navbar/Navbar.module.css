@@ -1,0 +1,54 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgb(10 12 11 / 0.75);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  width: min(100% - 2 * var(--space-6), var(--content-width));
+  height: var(--nav-height);
+  margin-inline: auto;
+}
+
+.brand {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  font-weight: 700;
+  background: var(--gradient-accent);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.links {
+  display: flex;
+  gap: var(--space-6);
+  margin-left: auto;
+}
+
+.link {
+  font-size: 0.92rem;
+  color: var(--color-muted);
+  transition: color var(--transition-fast);
+}
+
+.link:hover {
+  color: var(--color-text);
+}
+
+/* On small screens the brand and language toggle stay; section links hide. */
+@media (max-width: 760px) {
+  .links {
+    display: none;
+  }
+
+  .nav > :last-child {
+    margin-left: auto;
+  }
+}
